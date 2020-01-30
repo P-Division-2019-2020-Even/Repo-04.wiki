@@ -1,4 +1,4 @@
-# # 1.Problem Definition
+# 1.Problem Definition
 ###  Need Statement
 For an upcoming event in KLETECH, there is a need for a robot that can play musical instruments to entertain the audience.
 
