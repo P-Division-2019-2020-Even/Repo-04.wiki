@@ -21,3 +21,7 @@ Design a user-friendly and portable xylophone bot, the size of which should be 1
 |9|What all other features you want in machine |* Different types of modes<br>* Good outlook <br>* machine Should use two sticks for playing tunes|Features|
 
 ## 1.2 Basic Survey and requirements
+<p align="center">Table 2:Observation from literature survey
+
+|Observation from Surveys|Requirement|
+|--|--|
