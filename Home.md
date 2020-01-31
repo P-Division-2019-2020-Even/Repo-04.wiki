@@ -23,5 +23,33 @@ Design a user-friendly and portable xylophone bot, the size of which should be 1
 ## 1.2 Basic Survey and requirements
 <p align="center">Table 2:Observation from literature survey
 
-|Observation from Surveys|Requirement|
+|Sl No|Observation from Surveys|Requirement|
+|--|--|--|
+|1||
+
+## 1.3 Identifying Client's Objectives
+<p align="center">Table 3: Objectives identified
+
+|Sl No| Objectives|
 |--|--|
+|1|Machine should be semi-automatic|
+|2|achine should be user interactive|
+|3|Machine should be portable|
+|4|Machine should power from main supply|
+
+## 1.4 Identify constraints
+<p align="center">Table 4:Identified Constraints
+
+|Sl No|Constraints |
+|--|--|
+|1|Weight should be less than one kilogram|
+|2|Dimensions|18 * 12 * 6 in inches|
+|3|Machine should play at least two tunes|
+|4|Machine should have a playtime of one hour|
+
+## 1.5 Establish Functions
+<p align="center">Table 5:Identified Functions
+
+|Sl No|Functions|
+|--|--|
+|1| 
