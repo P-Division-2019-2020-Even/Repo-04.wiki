@@ -24,18 +24,18 @@ Design a user-friendly and portable xylophone bot, the size of which should be 1
 <p align="center">Table 2:Observation from literature survey
 
 |Sl No|Observation from Surveys|Requirement|
- |--|--|--|
-|1|Weight of Machine|It should be less than 1kg|
+|--|--|--|
+|1|Weight of Machine|It should be less than 1 kg|
 |2|No of operations|It should have 3 different modes|
-|3|Cost|g |
+|3|Cost|It should be under Rs.5000|
 |4|No. of Tunes|It should play at least 2 tunes|
 |5|Materials to be used|Materials used to build, must be non-toxic and light weight|
 
 ## 1.3 Identifying Client's Objectives
 <p align="center">Table 3: Objectives identified
 
-|Sl No| Objectives|
-|--|--|--|
+|Sl No|Objectives|
+|--|--|
 |1|Machine should be semi-automatic|
 |2|achine should be user interactive|
 |3|Machine should be portable|
@@ -45,7 +45,7 @@ Design a user-friendly and portable xylophone bot, the size of which should be 1
 
 <p align="center">Table 4:Identified Constraints
 
-|Sl No|Constraints |
+|Sl No|Constraints|
 |--|--|
 |1|Weight should be less than one kilogram|
 |2|Dimensions|18 * 12 * 6 in inches|
