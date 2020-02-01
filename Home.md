@@ -1,9 +1,6 @@
 # 1.Problem Definition
 ###  Need Statement - For an upcoming event in KLETECH, there is a need for a robot that can play musical instruments to entertain the audience.
 
-##  Problem Definition
-Design a user-friendly and portable xylophone bot, the size of which should be 18 * 12 * 6 inches. The budget should not exceed Rs.4000.The machine should play 2 tunes. It should have 3 modes of operation, Mode 1- in which only first tune plays in repetition, Mode 2 - in which only second tune plays in repetition and Mode 3- in which both the tunes play one after each other, Out of which the user can select any one mode. It should have an efficiency of playing for 1 hour.
-
 ## 1.1 Question and answer 
 <p align="center">Table 1:Question and answer
 
@@ -36,9 +33,12 @@ Design a user-friendly and portable xylophone bot, the size of which should be 1
 |Sl No|Objectives|
 |--|--|
 |1|Machine should be semi-automatic|
-|2|achine should be user interactive|
+|2|Machine should be user interactive|
 |3|Machine should be portable|
 |4|Machine should power from main supply|
+
+
+**_Problem definition 1.1-_** Design a user-friendly, portable and user-interactive xylophone bot.
 
 ## 1.4 Identify constraints
 
@@ -47,13 +47,22 @@ Design a user-friendly and portable xylophone bot, the size of which should be 1
 |Sl No|Constraints|
 |--|--|
 |1|Weight should be less than one kilogram|
-|2|Dimensions|18 * 12 * 6 in inches|
+|2|Dimensions should not exceed 18 * 12 * 6 in inches|
 |3|Machine should play at least two tunes|
 |4|Machine should have a playtime of one hour|
+|5|Budget should not exceed Rs.5000.
+
+**_Problem definition 1.2-_** Design a user-friendly, portable and user-interactive xylophone bot. The bot should be approx 1 kg and the whole machine including the xylophone should have dimensions of 18 * 12 * 6 inches. The machine should play at least 2 tunes and the playtime should be of at least an hour. The budget should not exceed Rs.5000.
 
 ## 1.5 Establish Functions
 <p align="center">Table 5:Identified Functions
 
 |Sl No|Functions|
 |--|--|
-|1| 
+|1|Display 3 different modes|
+|2|Selects any one mode|
+|3|Repositioning of sticks| 
+|4|Play tunes according to the mode|
+|5|The tune repeats thrice in each mode|
+
+**_Problem definition 1.3-_** Design a user-friendly, portable and user-interactive xylophone bot. The bot should be approx 1 kg and the whole machine including the xylophone should have dimensions of 18 * 12 * 6 inches. The machine should play at least 2 tunes and the playtime should be of at least an hour. The budget should not exceed Rs.5000.The machine should display 3 modes of operation, Mode 1- in which only first tune plays in repetition, Mode 2 - in which only second tune plays in repetition and Mode 3- in which both the tunes play one after each other, out of which the user can select any one mode. The machine should play tunes according to the mode.
