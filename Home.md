@@ -82,7 +82,7 @@
 |6|After 3 repetition, user can select any other mode or stop|
 
 ## 2.2 Function tree
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/func_nnew.jpg)
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-01%20at%202.41.43%20PM.png)
 
 ## 2.3 Functional Clustering
 
