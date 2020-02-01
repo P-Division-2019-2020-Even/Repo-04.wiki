@@ -80,3 +80,16 @@
 |4|Play tunes according to the mode|
 |5|The tune should repeat thrice in each mode|
 |6|After 3 repetition, user can select any other mode or stop|
+
+## 2.2 Function tree
+
+
+## 2.3 Functional Clustering
+
+### 2.3.1 Sub Systems Identified
+1. User-interaction Unit
+2. Sticks handling unit
+3. Casing
+
+## 2.4 Establishing Means –Morphological Chart
+
