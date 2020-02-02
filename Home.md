@@ -93,4 +93,4 @@
 
 ## 2.4 Establishing Means –Morphological Chart
 
-<p align="center">
+##  ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/12.JPG)
