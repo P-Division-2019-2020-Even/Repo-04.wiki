@@ -15,7 +15,7 @@
 |7|What should be worktime of machine|One hour|Constraint|
 |8|What should be the source of power|Main supply|Objective|
 |9|What all other features you want in machine |* Different types of modes<br>* Good outlook <br>* machine Should use two sticks for playing tunes|Features|
-
+|10|What should be the cost of machine|The cost should not exceed Rs.5000|Constraint|
 ## 1.2 Basic Survey and requirements
 <p align="center">Table 2:Observation from literature survey
 
@@ -50,7 +50,7 @@
 |2|Dimensions should not exceed 18 * 12 * 6 in inches|
 |3|Machine should play at least two tunes|
 |4|Machine should have a playtime of one hour|
-|5|Budget should not exceed Rs.5000.
+|5|Budget should not exceed Rs.5000|
 
 **_Problem definition 1.2-_** Design a user-friendly, portable and user-interactive xylophone bot. The bot should be approx 1 kg and the whole machine including the xylophone should have dimensions of 18 * 12 * 6 inches. The machine should play at least 2 tunes and the playtime should be of at least an hour. The budget should not exceed Rs.5000.
 
