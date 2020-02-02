@@ -93,3 +93,4 @@
 
 ## 2.4 Establishing Means –Morphological Chart
 
+<p align="center">
