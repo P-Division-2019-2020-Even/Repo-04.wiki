@@ -1,1 +1,28 @@
-..
+# 2. Conceptual Design and Product Architecture
+## 2.1 Establishing Functions
+
+<p align="center">Table 6: List of all identified functions
+
+|Sl No|Functions|
+|--|--|
+|1|Display 3 different modes|
+|2|Selects any one mode|
+|3|Reposition the sticks|
+|4|Play tunes according to the mode|
+|5|The tune should repeat thrice in each mode|
+|6|After 3 repetition, user can select any other mode or stop|
+
+## 2.2 Function tree
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-05%20at%2012.25.57%20PM.png)
+
+## 2.3 Functional Clustering
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-05%20at%2012.37.17%20PM.png)
+### 2.3.1 Sub Systems Identified
+1. User-interaction Unit
+2. Sticks handling unit
+3. Xylophone handling unit
+4. Casing
+
+## 2.4 Establishing Means –Morphological Chart
+
+##  ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/12.JPG)
