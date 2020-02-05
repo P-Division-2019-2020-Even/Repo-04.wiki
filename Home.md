@@ -67,31 +67,3 @@
 
 **_Problem definition 1.3-_** Design a user-friendly, portable and user-interactive xylophone bot. The bot should be approx 1 kg and the whole machine including the xylophone should have dimensions of 18 * 12 * 6 inches. The machine should play at least 2 tunes and the playtime should be of at least an hour. The budget should not exceed Rs.5000.The machine should display 3 modes of operation, Mode 1- in which only first tune plays in repetition, Mode 2 - in which only second tune plays in repetition and Mode 3- in which both the tunes play one after each other, out of which the user can select any one mode. The machine should play tunes according to the mode.
 
-# 2. Conceptual Design and Product Architecture
-## 2.1 Establishing Functions
-
-<p align="center">Table 6: List of all identified functions
-
-|Sl No|Functions|
-|--|--|
-|1|Display 3 different modes|
-|2|Selects any one mode|
-|3|Reposition the sticks|
-|4|Play tunes according to the mode|
-|5|The tune should repeat thrice in each mode|
-|6|After 3 repetition, user can select any other mode or stop|
-
-## 2.2 Function tree
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-05%20at%2012.25.57%20PM.png)
-
-## 2.3 Functional Clustering
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-05%20at%2012.37.17%20PM.png)
-### 2.3.1 Sub Systems Identified
-1. User-interaction Unit
-2. Sticks handling unit
-3. Xylophone handling unit
-4. Casing
-
-## 2.4 Establishing Means –Morphological Chart
-
-##  ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/12.JPG)
