@@ -89,7 +89,8 @@
 ### 2.3.1 Sub Systems Identified
 1. User-interaction Unit
 2. Sticks handling unit
-3. Casing
+3. Xylophone handling unit
+4. Casing
 
 ## 2.4 Establishing Means –Morphological Chart
 
