@@ -67,25 +67,23 @@ Concept-4
 
 |Concept No.|Objective|Score Given|Justification|
 |--|--|--|--|
-|1|safety|  |  |
-||Ease of use|||
+|1|Ease of use|  |  |
 ||Portability|||
-||Use of Standard Parts|||
+||Speed of stick movement|||
 ||Cost|||
-|2|safety|  |  |
-||Ease of use|||
+|||||
+|2|Ease of use|  |  |
 ||Portability|||
-||Use of Standard Parts|||
+||Speed of stick movement|||
 ||Cost|||
-|3|safety|  |  |
-||Ease of use|||
+|||||
+|3|Ease of use|  |  |
 ||Portability|||
-||Use of Standard Parts|||
+||Speed of stick movement|||
 ||Cost|||
-|4|safety|  |  |
-||Ease of use|||
+|||||
+|4|Ease of use|  |  |
 ||Portability|||
-||Use of Standard Parts|||
+||Speed of stick movement|||
 ||Cost|||
-
 
