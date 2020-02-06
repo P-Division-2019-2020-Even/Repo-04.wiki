@@ -67,23 +67,23 @@ Concept-4
 
 |Concept No.|Objective|Score Given|Justification|
 |--|--|--|--|
-|1|Ease of use|  |  |
-||Portability|||
-||Speed of stick movement|||
-||Cost|||
+|1|Ease of use|++| It involves input by keyboard|
+||Portability|+||
+||Speed of stick movement|+||
+||Cost|+||
 |||||
-|2|Ease of use|  |  |
-||Portability|||
-||Speed of stick movement|||
-||Cost|||
+|2|Ease of use|DATIVE |DATIVE|
+||Portability|DATIVE|DATIVE|
+||Speed of stick movement|DATIVE|DATIVE|
+||Cost|DATIVE|DATIVE|
 |||||
-|3|Ease of use|  |  |
-||Portability|||
-||Speed of stick movement|||
-||Cost|||
+|3|Ease of use| -| It involves the Meachanisum which is diffficult to maintain |
+||Portability|-||
+||Speed of stick movement|-||
+||Cost|+||
 |||||
-|4|Ease of use|  |  |
-||Portability|||
-||Speed of stick movement|||
-||Cost|||
+|4|Ease of use| -|  |
+||Portability|-||
+||Speed of stick movement|0||
+||Cost|+||
 
