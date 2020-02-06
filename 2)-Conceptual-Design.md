@@ -70,7 +70,7 @@ Concept-4
 |1|Ease of use|++| It involves input by keyboard|
 ||Portability|+|It is light-weight and includes small parts|
 ||Speed of stick movement|+|Since it involves usage of servo motors, the movement of sticks are fast|
-||Cost|+|It involves usage of 4 motors|
+||Cost|++|It involves usage of 4 motors|
 |||||
 |2|Ease of use|DATIVE |DATIVE|
 ||Portability|DATIVE|DATIVE|
@@ -85,4 +85,4 @@ Concept-4
 |4|Ease of use| -| It’s maintenance requires the same effort as the idea 2 |
 ||Portability|-|It is not that that portable|
 ||Speed of stick movement|0|Vertical motion with the help of DC Motor is faster|
-||Cost|++|It involves usage of 2 servo motors and 2 DC motor|
+||Cost|+|It involves usage of 2 servo motors and 2 DC motor|
