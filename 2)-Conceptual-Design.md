@@ -16,7 +16,7 @@
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-05%20at%2012.25.57%20PM.png)
 
 ## 2.3 Functional Clustering
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-05%20at%2012.37.17%20PM.png)
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-06%20at%204.03.43%20PM.png)
 ### 2.3.1 Sub Systems Identified
 1. User-interaction Unit
 2. Sticks handling unit
