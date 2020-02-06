@@ -28,6 +28,11 @@
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/123.JPG?raw=true)
 
 ## 2.5 Concept generation
+Concept 1
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-06%20at%2012.42.52%20(1).jpeg)
+
+Concept 2
+
 ## 2.6 Concept Selection
 ### 2.6.1 Weightage to objective
 |Objectives|Weightage|
