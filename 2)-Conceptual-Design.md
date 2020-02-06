@@ -72,4 +72,20 @@ Concept-4
 ||Portability|||
 ||Use of Standard Parts|||
 ||Cost|||
+|2|safety|  |  |
+||Ease of use|||
+||Portability|||
+||Use of Standard Parts|||
+||Cost|||
+|3|safety|  |  |
+||Ease of use|||
+||Portability|||
+||Use of Standard Parts|||
+||Cost|||
+|4|safety|  |  |
+||Ease of use|||
+||Portability|||
+||Use of Standard Parts|||
+||Cost|||
+
 
