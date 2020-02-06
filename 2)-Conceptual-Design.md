@@ -35,8 +35,7 @@ Concept 2
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/20200206_131127.jpg?raw=true)
 
 Concept 3
-
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-06%20at%2013.01.31%20(1).jpeg)
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/20200206_151145.jpg?raw=true)
 
 Concept-4
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-06%20at%2013.02.00.jpeg)
