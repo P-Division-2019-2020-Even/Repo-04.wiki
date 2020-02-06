@@ -85,5 +85,5 @@ Concept-4
 |4|Ease of use| -|  |
 ||Portability|-||
 ||Speed of stick movement|0||
-||Cost|+||
+||Cost|++||
 
