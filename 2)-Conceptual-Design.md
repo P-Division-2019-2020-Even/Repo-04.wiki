@@ -62,3 +62,14 @@ Concept-4
 |+Score|||0||||
 |-Score|||0||||
 |Total||28|0|-10|-5|
+
+## Justification 
+
+|Concept No.|Objective|Score Given|Justification|
+|--|--|--|--|
+|1|safety|  |  |
+||Ease of use|||
+||Portability|||
+||Use of Standard Parts|||
+||Cost|||
+
