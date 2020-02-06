@@ -35,6 +35,7 @@ Concept 2
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-06%20at%2012.42.16.jpeg)
 
 Concept 3
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/WhatsApp%20Image%202020-02-06%20at%2012.42.16.jpeg)
 
 
 ## 2.6 Concept Selection
