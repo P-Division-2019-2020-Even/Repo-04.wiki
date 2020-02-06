@@ -57,11 +57,11 @@ Concept-4
 |--|--|--|--|--|--|
 |Ease of use|6|++|DATIVE|-|-|
 |Portability|3|+|DATIVE|-|-|
-|Speed of stick movement|9|+|DATIVE|-|0|
+|Speed of stick movement|9|+|DATIVE|-|+|
 |Cost|4|+|DATIVE|++|+|
 |+Score|||0||||
 |-Score|||0||||
-|Total||28|0|-10|-5|
+|Total||28|0|-10|4|
 
 ## Justification 
 
@@ -84,5 +84,5 @@ Concept-4
 |||||
 |4|Ease of use| -| It’s maintenance requires the same effort as the idea 2 |
 ||Portability|-|It is not that that portable|
-||Speed of stick movement|0|Vertical motion with the help of DC Motor is faster|
+||Speed of stick movement|+|Vertical motion with the help of DC Motor is faster|
 ||Cost|+|It involves usage of 2 servo motors and 2 DC motor|
