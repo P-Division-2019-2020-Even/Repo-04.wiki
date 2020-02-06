@@ -26,3 +26,25 @@
 ## 2.4 Establishing Means –Morphological Chart
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/123.JPG?raw=true)
+
+## 2.5 Concept generation
+## 2.6 Concept Selection
+### 2.6.1 Weightage to objective
+|Objectives|Weightage|
+|--|--|
+|Ease of use||
+|Portability||
+|Speed of stick movement||
+|Cost||
+
+### 2.6.2 Pugh Chart
+
+|Objectives|Weightage|Concept 1|Concept 2||Concept 3|Concept 4|
+|--|--|--|--|--|--|
+|Ease of use||||||
+|Portability||||||
+|Speed of stick movement||||||
+|Cost||||||
+|+Score||||||
+|-Score||||||
+|Total||||||
