@@ -41,19 +41,19 @@ Concept 3
 ### 2.6.1 Weightage to objective
 |Objectives|Weightage|
 |--|--|
-|Ease of use||
-|Portability||
-|Speed of stick movement||
-|Cost||
+|Ease of use|6|
+|Portability|3|
+|Speed of stick movement|9|
+|Cost|4|
 
 ### 2.6.2 Pugh Chart
 
 |Objectives|Weightage|Concept 1|Concept 2||Concept 3|Concept 4|
 |--|--|--|--|--|--|
-|Ease of use||||||
-|Portability||||||
-|Speed of stick movement||||||
-|Cost||||||
-|+Score||||||
-|-Score||||||
+|Ease of use|6|++|DATIVE|||
+|Portability|3|+|DATIVE|||
+|Speed of stick movement|9|++|DATIVE|||
+|Cost|4|+|DATIVE|||
+|+Score||0||||
+|-Score||0||||
 |Total||||||
