@@ -15,6 +15,14 @@
 ###                4.3.2 Flowchart for User Interaction Unit
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Untitled%20Diagram%20(4).jpg)
 
-# 4.4 Motor and Battery sizing
+## 4.4 Bill of Materials
 
+## 4.5 Motor and Battery sizing
+
+### 4.5.1 Motor Sizing
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-15%20at%209.47.16%20PM.png)
+
+### 4.5.2 Battery Sizing
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-15%20at%209.47.28%20PM.png)
+
