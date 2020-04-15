@@ -1,18 +1,20 @@
-## 1.3D Modeling
-## 2.Circuit Diagram
+## 4.1 3D Modeling
+## 4.2 Circuit Diagram
 
-###               Circuit for Stick Handling Unit
+###               4.2.1 Circuit for Stick Handling Unit
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-20%20at%201.34.05%20PM.png)
 
-###               Circuit for User Interaction Unit
+###               4.2.2 Circuit for User Interaction Unit
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-19%20at%202.30.23%20PM.png)
 
-## 3.Flowchart
+## 4.3 Flowchart
 
-###                Flowchart for Stick Handling Unit
+###               4.3.1 Flowchart for Stick Handling Unit
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Untitled%20Diagram%20(3).jpg)
 
-###                Flowchart for User Interaction Unit
+###                4.3.2 Flowchart for User Interaction Unit
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Untitled%20Diagram%20(4).jpg)
 
-# 4.Motor and Battery sizing
+# 4.4 Motor and Battery sizing
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-15%20at%209.47.16%20PM.png)
