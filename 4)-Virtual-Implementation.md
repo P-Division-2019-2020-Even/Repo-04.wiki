@@ -1,5 +1,8 @@
 ## 1.3D Modeling
 ## 2.Circuit Diagram
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-20%20at%201.34.05%20PM.png)
+
 ## 3.Flowchart
 
 ### Flowchart for Stick Handling Unit
