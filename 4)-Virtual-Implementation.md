@@ -3,10 +3,10 @@
 ### 1.1)Servo Holder 1 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/1.PNG?raw=true)
 ### 1.2)Servo Holder 2
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Holder-1.PNG?raw=true)
 ### 1.3)Base
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Base.PNG?raw=true)
-### 1.4
+### 1.4)Stick Holder
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/2.PNG?raw=true)
 ## 3D Model
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/model.PNG?raw=true)
 ## 4.2 Circuit Diagram
