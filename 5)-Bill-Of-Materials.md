@@ -1,4 +1,4 @@
-# 5.Bill Of Materials
+## 5.Bill Of Materials
 <p  align="center">Bill Of Materials
 
 |SI No|Part Name|Material with which the part is made up of|Specification of the part|Quantity|Fabricated|
