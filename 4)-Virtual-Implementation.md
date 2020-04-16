@@ -44,7 +44,11 @@
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-15%20at%209.47.28%20PM.png)
 
-## 4.6 Interface performance Specification
+## 4.6 Function Specification
+
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-16%20at%203.01.30%20PM.png)
+
+## 4.7 Interface performance Specification
 
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-16%20at%202.42.03%20PM.png)
 
