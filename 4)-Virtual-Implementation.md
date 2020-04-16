@@ -1,8 +1,8 @@
 ## 4.1 3D Modeling
 ### 1)Servo Holder 1 
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Holder-1.PNG?raw=true)
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/1.PNG?raw=true)
 ### 2)Servo Holder 2
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Holder-2.PNG?raw=true)
+!
 ### 3)Base
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Base.PNG?raw=true)
 
