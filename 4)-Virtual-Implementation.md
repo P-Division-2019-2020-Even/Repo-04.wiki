@@ -1,4 +1,7 @@
 ## 4.1 3D Modeling
+### 1)Holder 1 
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Holder-1.PNG?raw=true)
+### 1)Holder 2
 ## 4.2 Circuit Diagram
 
 ###               4.2.1 Circuit for Stick Handling Unit
