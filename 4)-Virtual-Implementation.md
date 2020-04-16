@@ -58,9 +58,6 @@
 ### Zip file
 https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/3D%20model.zip?raw=true
 
-## 4.6 Function Specification
-
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-16%20at%203.01.30%20PM.png)
 
 ## 4.7 Interface performance Specification
 
