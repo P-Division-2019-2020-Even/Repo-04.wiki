@@ -3,6 +3,15 @@
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Holder-1.PNG?raw=true)
 ### 2)Servo Holder 2
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Holder-2.PNG?raw=true)
+### 3)Stick Holder
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/S_holder.PNG?raw=true)
+### 4)Base
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Base.PNG?raw=true)
+### 5)L Clamp
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/L-clamp.PNG?raw=true)
+### 6)Connector
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/connector.PNG?raw=true)
+
 ## 4.2 Circuit Diagram
 
 ###               4.2.1 Circuit for Stick Handling Unit
