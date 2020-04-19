@@ -1,7 +1,18 @@
-## Interface performance Specification
+Interface performance Specification
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-16%20at%202.42.03%20PM.png)
+## |Stick Handling Unit|User-Interaction Unit|Casing|
+|--|--|--
+|### Data Interaction|Stick Handling Unit works based on the instructions passed by the User-Interaction Unit|-|
+|### Spatial Interaction|-|Stick handling Unit is placed on the base|
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-16%20at%202.42.57%20PM.png)
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-16%20at%202.44.52%20PM.png)
+## |User-Interaction Unit|Stick Handling Unit|Casing|
+|--|--|--
+|### Data Interaction|User-Interaction Unit will give the instructions to the Stick Handling Unit based on that the sticks will move|-|
+|### Spatial Interaction|-|-|
+
+
+## |Casing|Stick Handling Unit|User-Interaction Unit|
+|--|--|--
+|### Data Interaction|-|-|
+|### Spatial Interaction|Stick handling Unit is placed on the base|-|
