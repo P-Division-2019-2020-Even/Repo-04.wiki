@@ -18,6 +18,9 @@
 ###               4.2.2 Circuit for User Interaction Unit
 ![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-02-19%20at%202.30.23%20PM.png)
 
+### 4.2.3 Master Circuit
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-19%20at%201.47.45%20PM.png)
+
 ## 4.3 Flowchart
 
 ###               4.3.1 Flowchart for Stick Handling Unit
