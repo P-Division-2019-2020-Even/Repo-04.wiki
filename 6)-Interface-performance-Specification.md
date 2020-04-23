@@ -2,10 +2,7 @@
 
 |Stick Handling Unit|User-Interaction Unit|Casing|
 |--|--|--
-|Data Interaction|Stick Handling Unit works based on the instructions passed by the User-Interaction Unit i.e., Modes 
-Mode 1.Tune 1
-Mode 2.Tune 2
-Mode 3.Tune 3|-|
+|Data Interaction|Stick Handling Unit works based on the instructions passed by the User-Interaction Unit i.e., Modes Mode1-Tune1 Mode2-Tune2 Mode3-Tune3|-|
 |Spatial Interaction|-|Stick handling Unit is fixed on the base|
 
 
