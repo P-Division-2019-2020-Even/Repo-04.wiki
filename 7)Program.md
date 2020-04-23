@@ -1,4 +1,4 @@
-##Code to play Happy Birthday tune
+# Code to play Happy Birthday tune
 
 #include <Servo.h>
 int servo_d1=13,servo_d2=11,servo_U1=12,servo_U2=10;//assigning of pins to servos
