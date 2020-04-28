@@ -56,7 +56,8 @@
 
 ### 4.5.2 Battery Sizing
 
-![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-15%20at%209.47.28%20PM.png)
+![](https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/Screenshot%202020-04-28%20at%203.23.01%20PM.png)
+
 ## 4.6 
 ### Zip file
 https://github.com/P-Division-2019-2020-Even/Repo-04/blob/master/3D%20model.zip?raw=true
